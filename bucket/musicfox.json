@@ -1,11 +1,11 @@
 {
-    "version": "5.3.1-nightly.20261208.1562f4f",
+    "version": "5.3.1-nightly.20261209.0636e7d",
     "description": "Another TUI of CloudMusic Client write in Go.",
     "homepage": "https://github.com/go-musicfox/go-musicfox",
     "license": "MIT License",
-    "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261208.1562f4f/go-musicfox_5.3.1-nightly.20261208.1562f4f_windows_amd64.zip",
-    "hash": "b05f3384ffe019c6891ae7bf6a4afb25b882336f2b1d7f74f57bdcf5962bc695",
-    "extract_dir": "go-musicfox_5.3.1-nightly.20261208.1562f4f_windows_amd64",
+    "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1-nightly.20261209.0636e7d/go-musicfox_5.3.1-nightly.20261209.0636e7d_windows_amd64.zip",
+    "hash": "1f391c3e771752a0a8cd9a1fb40c75e0dca323f6b7edf1ea23c868d373279813",
+    "extract_dir": "go-musicfox_5.3.1-nightly.20261209.0636e7d_windows_amd64",
     "shortcuts": [
         [
             "musicfox.exe",
